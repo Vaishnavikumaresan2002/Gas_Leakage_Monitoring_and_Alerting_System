@@ -19,6 +19,7 @@ The simulation demonstrates gas sensor reading, threshold-based detection, and a
 3. ESP8266 Wi-Fi Module
 4. LED
 5. Buzzer
+6. resister 220ohm
 
 4. Simulation Process
 
@@ -46,23 +47,6 @@ Result Analysis
 - Detection Status: Gas Leakage Detected!
 
 The program successfully entered the threshold-exceeded condition and displayed the alert message.
-
-6. Simulation Status
-
-Test| Status
-Arduino program execution| Passed
-Gas sensor reading| Observed
-Threshold comparison| Passed
-Alert message generation| Passed
-Normal condition testing| Pending
-Wi-Fi connectivity| Pending
-Cloud communication| Pending
-
-7. Conclusion
-
-The simulation demonstrates the basic operation of the Gas Leakage Monitoring and Alerting System. The Arduino successfully reads the sensor value and generates an alert message when the reading exceeds the programmed threshold.
-
-Further testing is required to verify normal-condition operation and complete the Wi-Fi and cloud communication features.
 
 8. Note
 
