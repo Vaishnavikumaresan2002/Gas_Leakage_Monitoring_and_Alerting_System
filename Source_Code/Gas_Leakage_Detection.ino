@@ -1,8 +1,8 @@
 #include <SoftwareSerial.h>
 
 #define GAS_SENSOR A0
-#define LED 8
-#define BUZZER 9
+#define LED 12
+#define BUZZER 13
 
 SoftwareSerial esp(2, 3);
 
