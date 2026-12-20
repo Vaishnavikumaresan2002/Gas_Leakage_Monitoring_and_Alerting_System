@@ -23,6 +23,6 @@ Arduino UNO, MQ-2 gas sensor, ESP8266 (ESP-01), LED + 220 ohm resistor, buzzer, 
 
 ## Status
 - Detection and alert logic: simulated in Mokxi (reading 1023 triggers the alert).
-- Wi-Fi/cloud upload and SMS: implemented (see `SETUP_GUIDE.md`). Add screenshots of the ThingSpeak chart and the received SMS after your hardware test.
+- Wi-Fi/cloud upload and SMS: implemented (see `SETUP_GUIDE.md`).
 
 The threshold needs calibration on real hardware. This is an educational prototype, not a certified safety device.
